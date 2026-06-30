@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xavier College Library</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+<body>
+
+<!--================ NAVBAR ================-->
+<header>
+  <div class="logo">
+    <i class="fas fa-book-open-reader"></i>
+    Xavier Library
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-btn">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+</header>
+
+<!--================ HERO ================-->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-label">Xavier College — Est. 1998</span>
+    <h1>Your Gateway to<br><em>Academic Excellence</em></h1>
+    <p>Explore 20,000+ books, research journals, digital resources, and quiet study spaces — all designed for student success.</p>
+    <div class="hero-buttons">
+      <a href="#books" class="btn">Explore Books</a>
+      <a href="#contact" class="btn btn-outline">Get Membership</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>20K+</strong><span>Books</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><strong>500+</strong><span>Journals</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><strong>3000+</strong><span>Students</span></div>
+    </div>
+  </div>
+</section>
+
+<!--================ SEARCH ================-->
+<section class="search-section">
+  <div class="search-inner">
+    <h2>Search the Collection</h2>
+    <p class="search-sub">Find books, journals, and digital resources across all departments</p>
+    <div class="search-box">
+      <div class="search-input-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search by title, author, subject or ISBN…">
+      </div>
+      <select class="search-select">
+        <option value="">All Categories</option>
+        <option>Computer Science</option>
+        <option>Business Studies</option>
+        <option>Medical Science</option>
+        <option>Engineering</option>
+        <option>Humanities</option>
+        <option>Law</option>
+      </select>
+      <button>Search</button>
+    </div>
+  </div>
+</section>
+
+<!--================ FEATURED BOOKS ================-->
+<section class="books" id="books">
+  <div class="section-header">
+    <span class="section-eyebrow">Our Collection</span>
+    <h2 class="section-title">Featured Books</h2>
+    <p class="section-sub">Curated collections across every discipline</p>
+  </div>
+
+  <div class="book-grid">
+
+    <div class="book-card">
+      <div class="book-img-wrap">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600" alt="Computer Science">
+        <span class="book-badge">Most Borrowed</span>
+      </div>
+      <div class="book-info">
+        <span class="book-cat">Technology</span>
+        <h3>Computer Science</h3>
+        <p>Programming, AI, Networking and Software Engineering fundamentals.</p>
+        <div class="book-footer">
+          <span class="book-count"><i class="fas fa-copy"></i> 240 titles</span>
+          <a href="#" class="book-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-img-wrap">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600" alt="Business Studies">
+        <span class="book-badge">New Arrivals</span>
+      </div>
+      <div class="book-info">
+        <span class="book-cat">Commerce</span>
+        <h3>Business Studies</h3>
+        <p>Finance, Accounting, Management and Economics resources.</p>
+        <div class="book-footer">
+          <span class="book-count"><i class="fas fa-copy"></i> 180 titles</span>
+          <a href="#" class="book-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-img-wrap">
+        <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600" alt="Medical Science">
+      </div>
+      <div class="book-info">
+        <span class="book-cat">Health</span>
+        <h3>Medical Science</h3>
+        <p>Medical textbooks, clinical biology and healthcare references.</p>
+        <div class="book-footer">
+          <span class="book-count"><i class="fas fa-copy"></i> 310 titles</span>
+          <a href="#" class="book-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-img-wrap">
+        <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=600" alt="Engineering">
+        <span class="book-badge">Popular</span>
+      </div>
+      <div class="book-info">
+        <span class="book-cat">Engineering</span>
+        <h3>Engineering</h3>
+        <p>Civil, Mechanical, Electrical and Chemical engineering texts.</p>
+        <div class="book-footer">
+          <span class="book-count"><i class="fas fa-copy"></i> 195 titles</span>
+          <a href="#" class="book-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-img-wrap">
+        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600" alt="Law">
+      </div>
+      <div class="book-info">
+        <span class="book-cat">Law</span>
+        <h3>Legal Studies</h3>
+        <p>Constitutional, corporate and international law references.</p>
+        <div class="book-footer">
+          <span class="book-count"><i class="fas fa-copy"></i> 145 titles</span>
+          <a href="#" class="book-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-img-wrap">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600" alt="Humanities">
+        <span class="book-badge">Editor's Pick</span>
+      </div>
+      <div class="book-info">
+        <span class="book-cat">Humanities</span>
+        <h3>Arts & Humanities</h3>
+        <p>Literature, history, philosophy and social science collections.</p>
+        <div class="book-footer">
+          <span class="book-count"><i class="fas fa-copy"></i> 260 titles</span>
+          <a href="#" class="book-link">Browse <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--================ SERVICES ================-->
+<section class="services" id="services">
+  <div class="section-header">
+    <span class="section-eyebrow">What We Offer</span>
+    <h2 class="section-title">Library Services</h2>
+    <p class="section-sub">Everything you need to research, learn, and collaborate</p>
+  </div>
+
+  <div class="service-grid">
+
+    <div class="service">
+      <div class="service-icon-wrap">
+        <i class="fas fa-book"></i>
+      </div>
+      <div class="service-body">
+        <h3>Book Borrowing</h3>
+        <p>Borrow from 20,000+ titles with easy online tracking. Up to 5 books at a time, 14-day loan periods with renewal options.</p>
+        <a href="#" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="service-icon-wrap">
+        <i class="fas fa-laptop"></i>
+      </div>
+      <div class="service-body">
+        <h3>Digital Library</h3>
+        <p>Access thousands of e-books, research papers, and databases from JSTOR, IEEE, and PubMed — anywhere, anytime.</p>
+        <a href="#" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="service-icon-wrap">
+        <i class="fas fa-users"></i>
+      </div>
+      <div class="service-body">
+        <h3>Study Rooms</h3>
+        <p>8 private group rooms and 60+ individual desks. Book a quiet pod or a collaboration space for your team project.</p>
+        <a href="#" class="service-link">Book a room <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="service-icon-wrap">
+        <i class="fas fa-wifi"></i>
+      </div>
+      <div class="service-body">
+        <h3>Free WiFi</h3>
+        <p>Campus-wide high-speed internet with dedicated library bandwidth ensuring fast, uninterrupted connectivity for research.</p>
+        <a href="#" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="service-icon-wrap">
+        <i class="fas fa-print"></i>
+      </div>
+      <div class="service-body">
+        <h3>Print & Scan</h3>
+        <p>Free printing up to 20 pages per day. High-resolution scanning, photocopying and binding services available on-site.</p>
+        <a href="#" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="service-icon-wrap">
+        <i class="fas fa-graduation-cap"></i>
+      </div>
+      <div class="service-body">
+        <h3>Research Help</h3>
+        <p>One-on-one guidance from qualified librarians. Get expert support for thesis research, citations, and academic writing.</p>
+        <a href="#" class="service-link">Book a session <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--================ STATS ================-->
+<section class="stats">
+  <div class="stat">
+    <h2>20K+</h2>
+    <p>Books Available</p>
+  </div>
+  <div class="stat">
+    <h2>500+</h2>
+    <p>Research Journals</p>
+  </div>
+  <div class="stat">
+    <h2>3000+</h2>
+    <p>Active Students</p>
+  </div>
+  <div class="stat">
+    <h2>24/7</h2>
+    <p>Digital Access</p>
+  </div>
+</section>
+
+<!--================ GALLERY ================-->
+<section class="gallery" id="gallery">
+  <div class="section-header">
+    <span class="section-eyebrow">Our Spaces</span>
+    <h2 class="section-title">Library Gallery</h2>
+    <p class="section-sub">Spaces designed for focus, discovery, and collaboration</p>
+  </div>
+
+  <div class="gallery-grid">
+    <div class="gallery-item gallery-tall">
+      <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=700" alt="Library interior">
+      <div class="gallery-overlay"><span>Reading Hall</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=700" alt="Book shelves">
+      <div class="gallery-overlay"><span>Collections</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=700" alt="Study area">
+      <div class="gallery-overlay"><span>Study Pods</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700" alt="Group study">
+      <div class="gallery-overlay"><span>Group Rooms</span></div>
+    </div>
+  </div>
+</section>
+
+<!--================ CONTACT ================-->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+
+    <div class="contact-info">
+      <span class="section-eyebrow">Get in Touch</span>
+      <h2>We're Here to Help</h2>
+      <p>Have a question about membership, resources or services? Reach out and our team will respond within one working day.</p>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <strong>Email Us</strong>
+            <span>library@xaviercollege.edu</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <strong>Call Us</strong>
+            <span>+880 1234-567890</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <strong>Opening Hours</strong>
+            <span>Mon – Sat: 8:00 AM – 8:00 PM</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+          <div>
+            <strong>Location</strong>
+            <span>Xavier College Campus, Block B</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="john@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="How can we help?" required>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Write your message here…" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!--================ FOOTER ================-->
+<footer>
+  <div class="footer-top">
+
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <i class="fas fa-book-open-reader"></i>
+        Xavier Library
+      </div>
+      <p>Providing knowledge, innovation and academic excellence to every student since 1998.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+        <li><a href="#books"><i class="fas fa-chevron-right"></i> Books</a></li>
+        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Book Borrowing</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Digital Library</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Study Rooms</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Research Help</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Print & Scan</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-contact-list">
+        <li><i class="fas fa-envelope"></i> library@xaviercollege.edu</li>
+        <li><i class="fas fa-phone"></i> +880 1234-567890</li>
+        <li><i class="fas fa-clock"></i> Mon–Sat: 8 AM – 8 PM</li>
+        <li><i class="fas fa-location-dot"></i> Xavier College Campus, Block B</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="copyright">© 2026 Xavier College Library. All Rights Reserved.</div>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
